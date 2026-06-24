@@ -1,0 +1,396 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Personal Portfolio Website - Cpr</title>
+    <link rel="stylesheet" href="style.css" />
+    <script
+      src="https://kit.fontawesome.com/33c96be3d6.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+    <!-- ==================================  HEADER SECTION ================================= -->
+
+    <!-- ==== Header-->
+    <div id="header">
+      <!-- ==== Container-->
+      <div class="container">
+        <!-- ==== Navbar-->
+        <nav>
+          <!-- ==== logo image-->
+          <div class="logo-git">
+            <img src="images/monsterlogo.jpeg" alt="" class="logo" />
+          <h1><i class="fa-brands fa-github-alt"></i></h1>
+          
+          </div>
+          <!--logo image ==== -->
+          <!-- ==== ul lists -->
+          <ul id="sidemenu">
+            <li><a href="#header">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Sevices</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <i class="fa-s" onclick="closemenu()"
+              ><i class="fa-solid fa-xmark"></i
+            ></i>
+          </ul>
+          <i class="fa-s" onclick="openmenu()"
+            ><i class="fa-solid fa-bars"></i
+          ></i>
+          <!--ul lists ==== -->
+        </nav>
+        <!--Navbar ==== -->
+        <!-- ==== Header Text -->
+        <div class="header-text">
+          <p>Full-Stack Web Developer</p>
+          <h1>
+            Hi, I'm <span>Chandu</span><br />
+            From India
+          </h1>
+        </div>
+        <!-- Header Text ==== -->
+      </div>
+      <!--Container ====  -->
+    </div>
+    <!--Header ==== -->
+
+    <!-- ==================================  ABOUT SECTION ================================= -->
+
+    <!-- ==== About Section -->
+    <div id="about">
+      <!-- ==== Container -->
+      <div class="container">
+        <!-- ==== Row -->
+        <div class="row">
+          <!-- =====  about col-1 -->
+          <div class="about-col-1">
+            <img src="./images/user.jpeg" alt="" />
+          </div>
+          <!-- about col-1 ==== -->
+          <!-- =====  about col-2 -->
+          <div class="about-col-2">
+            <!-- ==== sub-title -->
+            <h1 class="sub-title">About Me</h1>
+            <!-- sub-title ==== -->
+            <!-- ==== abour para -->
+            <p style="text-align: justify">
+              I am a Full Stack Web Developer skilled in HTML, CSS, JavaScript,
+              React.js, Node.js, Express.js, and MongoDB. I build responsive,
+              user-friendly web applications and enjoy creating efficient
+              solutions while continuously learning new technologies. I am
+              passionate about solving real-world problems through innovative
+              web development.
+            </p>
+            <!-- about para ==== -->
+
+            <!-- ==== tab-titles -->
+            <div class="tab-titles">
+              <!-- ==== tab-links -->
+              <p class="tab-links active-link" onclick="opentab('skills')">
+                Skills
+              </p>
+              <p class="tab-links" onclick="opentab('experience')">
+                Experience
+              </p>
+              <p class="tab-links" onclick="opentab('education')">Education</p>
+              <!-- tab-links ==== -->
+            </div>
+            <!-- tab-titles ==== -->
+
+            <!-- ==== tab-contents -->
+            <div class="tab-contents active-tab" id="skills">
+              <!-- ==== ul lists -->
+              <ul>
+                <li>
+                  <span>Frontend Development</span><br />Building responsive web
+                  pages using HTML, CSS, JavaScript, and React
+                </li>
+                <li>
+                  <span>Backend Development</span><br />Developing server-side
+                  logic with Node.js, Express, and Database management
+                </li>
+                <li>
+                  <span>Database & Tools</span><br />
+                  Working with MongoDB/SQL databases, Git, and REST APIs
+                </li>
+              </ul>
+              <!--  ul lists ==== -->
+            </div>
+            <!-- tab-contents ==== -->
+            <!-- ==== tab-contents -->
+            <div class="tab-contents" id="experience">
+              <!-- ==== ul lists -->
+              <ul>
+                <li>
+                  <span>Frontend Development</span><br />
+                  Creating responsive web applications using HTML, CSS,
+                  JavaScript, and React
+                </li>
+
+                <li>
+                  <span>Backend Development</span><br />
+                  Building server-side applications with Node.js, Express.js,
+                  and REST APIs
+                </li>
+
+                <li>
+                  <span>Database & Tools</span><br />
+                  Working with MongoDB, SQL, Git, GitHub, and version control
+                  systems
+                </li>
+
+                <li>
+                  <span>Projects & Learning</span><br />
+                  Developed personal and academic projects to strengthen
+                  full-stack development skills
+                </li>
+              </ul>
+              <!--  ul lists ==== -->
+            </div>
+            <!-- tab-contents ==== -->
+            <!-- ==== tab-contents -->
+            <div class="tab-contents" id="education">
+              <!-- ==== ul lists -->
+              <ul>
+                <ul>
+                  <li>
+                    <span>Bachelor's Degree</span><br />
+                    Pursuing Graduation with a focus on Computer Science
+                  </li>
+
+                  <li>
+                    <span>Full Stack Development</span><br />
+                    Learning modern web technologies including React.js,
+                    Node.js, Express.js, and MongoDB
+                  </li>
+
+                  <ul>
+                    <li>
+                      <span>B.Tech - CSE (AI & ML)</span><br />
+                      Currently pursuing a Bachelor's degree in Computer Science
+                      and Engineering with specialization in Artificial
+                      Intelligence and Machine Learning
+                    </li>
+
+                    <li>
+                      <span>Academic Focus</span><br />
+                      Studying programming, data structures, artificial
+                      intelligence, machine learning, and software development
+                      concepts
+                    </li>
+
+                    <li>
+                      <span>Additional Learning</span><br />
+                      Self-learning Full Stack Web Development and building
+                      projects using modern web technologies
+                    </li>
+                  </ul>
+                </ul>
+              </ul>
+
+              <!--  ul lists ==== -->
+            </div>
+            <!-- tab-contents ==== -->
+          </div>
+          <!-- about col-2 ===== -->
+        </div>
+        <!-- Row ==== -->
+      </div>
+      <!--Container ==== -->
+    </div>
+    <!-- About Section ==== -->
+
+    <!-- =================================================== Services ========================== -->
+    <!-- ====== services -->
+
+    <div id="services">
+      <!-- =====container -->
+      <div class="container">
+        <!-- ===== sub-title -->
+        <h1 class="sub-title">My Services</h1>
+        <!-- sub-title ===== -->
+        <!-- ==== services-list -->
+        <div class="services-list">
+          <div>
+            <!-- <img src="./images/bug.png" alt="" /> -->
+            <i class="fa-solid fa-code"></i>
+            <h2>Frontend Developement</h2>
+            <p>
+              Building responsive, interactive web interfaces using HTML, CSS,
+              JavaScript, and React with smooth, clean layouts
+            </p>
+            <a href="#">Learn more</a>
+          </div>
+          <div>
+            <!-- <img src="./images/gears.png" alt="" /> -->
+            <i class="fa-solid fa-gear"></i>
+            <h2>Backend Developement</h2>
+            <p>
+              Developing robust, scalable server-side logic using Node.js and
+              Express alongside efficient, secure RESTful APIs.
+            </p>
+            <a href="#">Learn more</a>
+          </div>
+          <div>
+            <!-- <img src="./images/data-collection.png" alt="" /> -->
+            <i class="fa-solid fa-database"></i>
+            <h2>Database Integration</h2>
+            <p>
+              Architecting secure database models and dynamic schemas using
+              MongoDB for highly scalable, performance-driven web appl
+            </p>
+            <a href="#">Learn more</a>
+          </div>
+        </div>
+        <!-- services-list =====  -->
+      </div>
+      <!-- container ===== -->
+    </div>
+    <!-- services ============ -->
+
+    <!-- ============================== portfolio =================================== -->
+
+    <!-- ===== container -->
+    <div id="portfolio">
+      <div class="container">
+        <!-- ===== Subtitle -->
+        <h1 class="sub-title">My Work</h1>
+        <!-- sunTitle ===== -->
+        <!-- ===== Work List -->
+        <div class="work-list">
+          <!-- ===== Work -->
+          <div class="work">
+            <!--======= work images -->
+            <img src="./images/cpr08.png" alt="" />
+            <!-- work images ====== -->
+            <!-- ======= layer -->
+            <div class="layer">
+              <h3>My Portfolio</h3>
+              <p>
+                A modern and responsive Full Stack Web Developer portfolio
+                showcasing my skills, projects, and services. Built using HTML,
+                CSS, JavaScript, and modern web technologies with a clean and
+                user-friendly design.
+              </p>
+              <a href="#"><i class="fa-solid fa-link"></i></a>
+            </div>
+            <!-- layer ====== -->
+          </div>
+          <!-- Work -->
+          <!-- --------- -->
+          <div class="work">
+            <!-- ------------- -->
+            <img src="./images/todo.png" alt="" />
+            <!----------------->
+            <!-- ------- -->
+            <div class="layer">
+              <h3>ToDoApp</h3>
+              <p>
+                A modern and responsive To-Do List Web App designed to help
+                users manage daily tasks efficiently. Built using HTML, CSS,
+                JavaScript, and Local Storage with task tracking, progress
+                monitoring, and an interactive user-friendly interface.
+              </p>
+              <a href="https://cpr08tasks.vercel.app/"><i class="fa-solid fa-link"></i></a>
+            </div>
+            <!-- --------- -->
+          </div>
+          <!-- -------------- -->
+          <!-- -------------- -->
+          <div class="work">
+            <!-- -------- -->
+            <img src="./images/weather.png" alt="" />
+            <!-- ---------- -->
+            <!-- ---------- -->
+            <div class="layer">
+              <h3>WeatherApp</h3>
+              <p>
+                A modern and responsive Weather Forecast Web App showcasing
+                real-time weather updates, air quality monitoring, and 5-day
+                forecasts. Built using HTML, CSS, JavaScript, jQuery, and
+                OpenWeather API with a clean and user-friendly interface.
+              </p>
+              <a href="https://cpr08weather.vercel.app/"><i class="fa-solid fa-link"></i></a>
+            </div>
+            <!-- --------- -->
+          </div>
+          <!-- --------- -->
+        </div>
+        <!-- work List ====== -->
+        <!-- ===== btn -->
+        <a href="#" class="btn">See more</a>
+        <!-- btn ===== -->
+      </div>
+    </div>
+
+    <!-- container ======== -->
+
+    <!-- ================================= contact ====================================== -->
+    <!-- ===== contact -->
+    <div id="contact">
+      <!-- ===== container -->
+      <div class="container">
+        <!-- ===== row -->
+        <div class="row">
+          <!-- ======contact-left -->
+          <div class="contact-left">
+            <h1 class="sub-title">Contact Me</h1>
+            <p>
+              <i class="fa-solid fa-paper-plane"></i>chandureddya17@gmail.com
+            </p>
+            <p><i class="fa-solid fa-square-phone"></i>7569499969</p>
+            <div class="social-icons">
+              <a href="https://www.facebook.com/share/1F9xHvZBHV/"
+                ><i class="fa-brands fa-facebook"></i
+              ></a>
+              <a href="https://github.com/chandrapalreddy08"><i class="fa-brands fa-square-github"></i></a>
+              <a
+                href="https://www.instagram.com/invites/contact/?igsh=1uab4z1c83mzj&utm_content=110x2wav"
+                ><i class="fa-brands fa-instagram"></i
+              ></a>
+              <a
+                href="https://www.linkedin.com/in/a-chandrapal-reddy-2b2561390?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+                ><i class="fa-brands fa-linkedin"></i
+              ></a>
+            </div>
+            <a href="" download class="btn2">Download CV</a>
+          </div>
+          <!--contact-left  =====-->
+          <!-- ===== contact-right -->
+          <div class="contact-right">
+            <!-- ==== formatag -->
+            <form action="https://formspree.io/f/mwvngrvp" id="contactForm">
+              <!-- ==== details -->
+              <input type="text" name="Name" placeholder="Your Name" required />
+              <input type="email" name="email" placeholder="Your Email" />
+              <textarea
+                name="Message"
+                rows="6"
+                placeholder="Your message"
+              ></textarea>
+              <button onclick="submitBut()" class="btn btn2" type="submit">
+                Submit
+              </button>
+              <!-- details ==== -->
+            </form>
+            <!-- formTag ==== -->
+            <span id="msg"></span>
+          </div>
+          <!-- contact-right ===== -->
+        </div>
+        <!-- row ===== -->
+      </div>
+      <!-- ===== copy-right -->
+      <div class="copyright">
+        <p>©️2026, Made with ❤️ by Chandu</p>
+      </div>
+      <!-- copy-right ===== -->
+      <!-- container ====== -->
+    </div>
+    <!-- contact ====== -->
+    <script src="./script.js"></script>
+  </body>
+</html>
